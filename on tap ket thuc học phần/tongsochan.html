@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function tong(){
+        var so = document.getElementById('so').value;
+        var arrso = so.split("");
+        var tong = 0;
+        for(var i = 0; i < arrso.length; i++){
+            if(arrso[i]%2==0){
+                tong += Number(arrso[i]);
+            }
+            
+        }
+        document.getElementById('display').value = tong;
+    }
+</script>
+<body>
+    <h1>Tổng các số trong mảng</h1>
+    <input type="text" id="so">
+    <button onclick="tong()">Tính tổng</button>
+    <br>
+    <br>
+    <input type="text" id="display" value="Kết quả" readonly>
+</body>
+</html>

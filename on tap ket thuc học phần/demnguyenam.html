@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function demnguyenam(){
+        var vanban = document.getElementById('text').value;
+        var display = document.getElementById('display');
+        var count = 0;
+        for(var i = 0; i < vanban.length; i++){
+            if(vanban[i]=='a' ||vanban[i]=='e'|| vanban[i]=='i'||vanban[i]=='o' || vanban[i]=='u'){
+                count++;
+            }
+        }
+        display.innerHTML = `<p>${count}</p>`;
+    }
+</script>
+<body>
+    <h1>Đếm nguyên âm</h1>
+    <input id="text" type="text" placeholder="Nhập văn bản">
+    <button onclick="demnguyenam()">Kiểm tra</button>
+    <br>
+    <div id="display"></div>
+</body>
+</html>

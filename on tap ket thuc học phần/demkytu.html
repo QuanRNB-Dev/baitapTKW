@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function demkytu(){
+        var mang = document.getElementById('vanban').value;
+        var amang = mang.split("");
+        var count = 0;
+        for(var i = 0; i < amang.length; i++){
+            if((amang[i] >='a' && amang[i] <='z')||(amang[i] >='A' && amang[i] <='Z')){
+                count++;
+            }
+        }
+        document.getElementById('ketqua').value = count;
+    }
+</script>
+<body>
+    <h1>Đếm ký tự (không phải là số, khoảng trắng và các kí tự đặc biệt)</h1>
+    <input type="text" id="vanban">
+    <button onclick="demkytu()">Đếm</button>
+    <br>
+    <br>
+    <input type="text" id="ketqua" value="Kết quả" readonly>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function timmax(){
+        var mang = document.getElementById('mang').value;
+        var arrmang = mang.split(",");
+        var max = Number(arrmang[0]);
+        for(var i = 1; i < arrmang.length; i++){
+            if(max <= Number(arrmang[i])){
+                max = Number(arrmang[i]);
+            }
+        }
+        document.getElementById('ketqua').value = max;
+    }
+</script>
+<body>
+    <h1>Tìm max</h1>
+    <input type="text" id="mang" placeholder="Nhập mảng số 1, 2, 3, 4, ..">
+    <button onclick="timmax()">Tìm</button>
+    <br>
+    <br>
+    <input type="text" id="ketqua" value="KETQUA" readonly>
+</body>
+</html>

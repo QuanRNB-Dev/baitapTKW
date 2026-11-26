@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function demso(){
+        var vanban = document.getElementById('1').value;
+        var display = document.getElementById('display')
+        var count = 0;
+        for (var i = 0; i < vanban.length; i++){
+            if(vanban[i] >= '0' && vanban[i] <= '9'){
+                count++;
+            }
+        }
+        display.innerHTML = `<p>${count}<p>`;
+
+    }
+</script>
+<body>
+    <h1>Đếm số</h1>
+    <input id="1" type="text" placeholder="Nhập văn bản">
+    <button onclick="demso()">Đếm số</button>
+    <br>
+    <div id="display"></div>
+</body>
+</html>

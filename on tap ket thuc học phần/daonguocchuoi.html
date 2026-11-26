@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function daonguocchuoi(){
+        var text = document.getElementById('text').value;
+        var text1 = text.split("").reverse().join("");
+        document.getElementById('display').innerHTML = `<p> ${text1}</p>`
+    }
+</script>
+<body>
+   <h1>Đảo ngược chuỗi</h1> 
+   <input id="text" type="text" placeholder="Nhập văn bản">
+   <button onclick="daonguocchuoi()">Đảo ngược</button>
+   <br>
+    <div id="display"></div>
+</body>
+</html>
